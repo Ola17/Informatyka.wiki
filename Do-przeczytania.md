@@ -4,4 +4,6 @@
 
 [Focus: Czas dronów](http://www.focus.pl/sekrety-nauki/czas-dronw-jak-bdzie-si-krci-filmy-przyrodnicze-w-przyszoci-14423)
 
-[Zaklejenie kamery w komputerze : dlaczego ?](http://www.focus.pl/technologie/zaklej-sobie-kamere-to-nie-jest-teoria-spiskowa-14505?strona=1)
+[Focus: Zaklejenie kamery w komputerze- po co i dlaczego ?](http://www.focus.pl/technologie/zaklej-sobie-kamere-to-nie-jest-teoria-spiskowa-14505?strona=1)
+
+[Focus: Technologia medycyny](http://www.focus.pl/sekrety-nauki/nowy-miniaturowy-rozrusznik-serca-nie-potrzebuje-baterii-jak-dziala-14500)
