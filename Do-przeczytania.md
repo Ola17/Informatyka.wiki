@@ -1,0 +1,1 @@
+[Dlaczego łatwiej jest osiągnąć chaos (bałagan) niż porządek ?](http://www.ifpan.edu.pl/~tomsow/popular/mlody_technik/mt0812.pdf)
