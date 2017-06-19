@@ -1,0 +1,40 @@
+Wypracowanie 400 -800 słów
+
+Tematy (i przykładowe daty) oraz linki do filmów (Khan Academy, polecam poszukać również w innych źródłach)
+* [KhanAcademy - You Tube](https://www.youtube.com/playlist?list=PLAD5B880806EBE0A4)
+* [Khan Academy - portal](https://pl.khanacademy.org/)
+* wikipedia
+* wykłady politechniki warszawskiej/ wrocławskiej / Uj/ agh ...
+Pod każdym tematem zostały podane zagadnienia powiązane
+
+Tematy: 
+**Unifikacja oddziaływań (co to jest? kiedy powstała? czego dotyczy? ), model standardowy, badania w femilabie, Cernie**
+* [model standardowy](https://pl.wikipedia.org/wiki/Model_standardowy)
+* fermiony, bozony , kwarki , atomy ?
+
+
+**Reakcja jądrowa a fuzja termojądrowa - nowe metody otrzymywania energii**
+fermilab, cern , tokamaki , broń jądrowa , uran , pluton , mieszanka wzbogacona , 
+
+
+**Jak powstał nasz wszechświat ? Podział czasu na ery, czas Plancka (układ jednostek plancka) , unifikacja oddziaływań**
+
+
+**Co to gaz doskonały ? Dlaczego używa się uproszczonych modeli gazów rzeczywistych ? Różne modele gazu doskonałego ; Równanie Clapeyrona, związek pomiędzy energią kinetyczną cząsteczek a temperaturą gazu**
+
+
+**Efekt Dopplera **
+* co to jest?
+* akustyczny efekt dopplera
+* efekt dopplera dla fali  świetlnej
+* Przesunięcie ku czerwieni / fioletowi - wykorzystanie efektu dopplera do badania struktury wszechświata
+* zastosowania
+
+
+**Czarne dziury**
+* Czym są ? jak powstają?
+* ewolucja gwiazd
+* horyzont zdarzeń
+* film "Interstellar"
+* Osobliwość , zagięcia czasoprzestrzeni w pobliżu czarnych dziór
+* Stephen Hawking - badania , działalność naukowa , wykłady
