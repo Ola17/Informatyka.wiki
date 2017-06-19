@@ -1,6 +1,6 @@
 Wypracowanie 400 -800 słów
 
-Tematy (i przykładowe daty) oraz linki do filmów (Khan Academy, polecam poszukać również w innych źródłach)
+linki do filmów (Khan Academy, polecam poszukać również w innych źródłach)
 * [KhanAcademy - You Tube](https://www.youtube.com/playlist?list=PLAD5B880806EBE0A4)
 * [Khan Academy - portal](https://pl.khanacademy.org/)
 * wikipedia
@@ -8,6 +8,7 @@ Tematy (i przykładowe daty) oraz linki do filmów (Khan Academy, polecam poszuk
 Pod każdym tematem zostały podane zagadnienia powiązane
 
 Tematy: 
+
 **Unifikacja oddziaływań (co to jest? kiedy powstała? czego dotyczy? ), model standardowy, badania w femilabie, Cernie**
 * [model standardowy](https://pl.wikipedia.org/wiki/Model_standardowy)
 * fermiony, bozony , kwarki , atomy ?
@@ -23,7 +24,7 @@ fermilab, cern , tokamaki , broń jądrowa , uran , pluton , mieszanka wzbogacon
 **Co to gaz doskonały ? Dlaczego używa się uproszczonych modeli gazów rzeczywistych ? Różne modele gazu doskonałego ; Równanie Clapeyrona, związek pomiędzy energią kinetyczną cząsteczek a temperaturą gazu**
 
 
-**Efekt Dopplera **
+**Efekt Dopplera**
 * co to jest?
 * akustyczny efekt dopplera
 * efekt dopplera dla fali  świetlnej
