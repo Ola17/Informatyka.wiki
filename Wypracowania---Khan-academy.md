@@ -43,7 +43,10 @@ Tematy:
 
 
 **Gaz doskonały**
-Co to gaz doskonały ? Dlaczego używa się uproszczonych modeli gazów rzeczywistych ? Różne modele gazu doskonałego ; Równanie Clapeyrona, związek pomiędzy energią kinetyczną cząsteczek a temperaturą gazu**
+* Co to gaz doskonały ? 
+* Dlaczego używa się uproszczonych modeli gazów rzeczywistych ? 
+* Różne modele gazu doskonałego ; Równanie Clapeyrona
+* związek pomiędzy energią kinetyczną cząsteczek a temperaturą gazu
 
 
 
