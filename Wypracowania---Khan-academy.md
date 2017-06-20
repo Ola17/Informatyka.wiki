@@ -18,7 +18,8 @@ Tematy:
 fermilab, cern , tokamaki , broń jądrowa , uran , pluton , mieszanka wzbogacona , 
 
 
-**Jak powstał nasz wszechświat ? Podział czasu na ery, czas Plancka (układ jednostek plancka) , unifikacja oddziaływań**
+**Jak powstał nasz wszechświat ? Podział czasu na ery, czas Plancka (układ jednostek plancka) , unifikacja oddziaływań**[Jak powstał wszechświat - khan academy](https://pl.khanacademy.org/science/cosmology-and-astronomy/universe-scale-topic)
+
 
 
 **Co to gaz doskonały ? Dlaczego używa się uproszczonych modeli gazów rzeczywistych ? Różne modele gazu doskonałego ; Równanie Clapeyrona, związek pomiędzy energią kinetyczną cząsteczek a temperaturą gazu**
@@ -31,11 +32,15 @@ fermilab, cern , tokamaki , broń jądrowa , uran , pluton , mieszanka wzbogacon
 * Przesunięcie ku czerwieni / fioletowi - wykorzystanie efektu dopplera do badania struktury wszechświata
 * zastosowania
 
+**Czym jest światło ?**
+* [Khan Academy](https://pl.khanacademy.org/science/physics/light-waves#concept-intro)
 
-**Czarne dziury**
+
+**Czarne dziury**  Termin : 25.06.2017
 * Czym są ? jak powstają?
 * ewolucja gwiazd
 * horyzont zdarzeń
 * film "Interstellar"
 * Osobliwość , zagięcia czasoprzestrzeni w pobliżu czarnych dziór
-* Stephen Hawking - badania , działalność naukowa , wykłady
+* [Stephen Hawking o czarnych dziurach](https://www.youtube.com/watch?v=ku88Mx8i8A8) (+ inne filmy na you tube)
+* ["Życie gwiazd -Khan Academy"](https://pl.khanacademy.org/science/cosmology-and-astronomy/stellar-life-topic?ref=resume_learning#concept-intro)
