@@ -8,3 +8,5 @@ Do wglądu: co to jest , zakres materiału , filmiki i ćwiczenia . Z fizyki na 
 * "Odkrycia i projekty"
 * "Fale elektromagnetyczne"
 
+
+W zakładce "Wypracowania Khan Academy" są podane dwa pierwsze tematy napisania. Forma: Artykuł, język potoczny. Można załączyć zdjęcia , schematy , szkice . Zadanie sprawdzające umiejętność wyszukiwania przydatnych informacji oraz przekazania materiału w sposób prosty i zrozumiały (napisz tak , jakbyś chciała przedstawić zagadnienie rówieśnikom)
