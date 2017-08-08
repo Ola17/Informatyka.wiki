@@ -1,4 +1,4 @@
-
+[Focus: Jak działa księżyc?](http://www.focus.pl/kosmos/jak-dziala-ksiezyc-12790)
 [Komputer świat - cena internetu](http://www.komputerswiat.pl/opinie/internet-i-oprogramowanie/2017/07/nic-w-internecie-nie-jest-za-darmo-pora-to-zrozumiec.aspx#utm_campaign=ThematicBlocks&utm_source=KS&utm_medium=Without&utm_content=Item1_198x253&utm_term=Nie+przegap)
 
 
