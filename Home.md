@@ -1,13 +1,8 @@
-Khan Academy:  FUNKCJA WYMIERNA
+UDEMY.com
 
-https://www.youtube.com/watch?v=aK12o0weA1o
+Obowiązkowe:
+[Pochodne - kurs 1](https://www.udemy.com/calculus-i-derivatives/)
 
-https://www.youtube.com/watch?v=qNVnFeFKKnk
-
-https://www.youtube.com/watch?v=Y5lXv339yhc
-
-Cyfrowa Akademia: FUNKCJA WYMIERNA
-
-https://www.youtube.com/watch?v=x6QPH6VacC4&t=46s
-
-https://www.youtube.com/watch?v=YOtqBLS_zb4&t=27s
+Nadprogramowe (uwaga, specyficzny lektor)
+[Kurs 2 , cz. 1](https://www.udemy.com/maxima-and-minima-concepts-applications-of-derivatives/)
+[kurs 2 , cz. 2](https://www.udemy.com/maxima-and-minima-2-applications-of-derivatives/)
