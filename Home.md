@@ -17,3 +17,5 @@ KHAN ACADEMY:
 
 
 https://www.spidersweb.pl/2016/04/facebook-regulamin-prywatnosc.html
+
+https://www.spidersweb.pl/2016/08/facebook-inwigilacja.html
