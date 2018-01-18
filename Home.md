@@ -14,3 +14,6 @@ KHAN ACADEMY:
 
 
 [Pochodna](https://pl.khanacademy.org/math/differential-calculus) (od "wprowadzenie do różniczkowania" do końca działu)
+
+
+https://www.spidersweb.pl/2016/04/facebook-regulamin-prywatnosc.html
